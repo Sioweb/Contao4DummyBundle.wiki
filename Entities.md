@@ -18,3 +18,7 @@ In Contao gibt es mit Doctrine zwei Systeme, mit denen Tabellen aufgebaut werden
         "doctrine/dbal": "~2.4"
     },
 ```
+
+**Plugin.php**
+
+...
