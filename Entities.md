@@ -1,3 +1,9 @@
+## Contao und Entities
+
+In Contao gibt es mit Doctrine zwei Systeme, mit denen Tabellen aufgebaut werden können. Die `DCA` mit den den Array-Indexen `sql` und die Einstellungen die sich aus den Entities ergeben. In Contao 4 verwendet der Core selbst noch keine Entities, diese müssen weiterhin mittels der DCA erweitert werden.
+
+Sollen in einem Modul Entities verwendet werden, dürfen in den DCA-Dateien keine `sql`-Einträge mehr eingetragen sein, da Contao sonst versucht sich selbst zu überschreiben.
+
 Entities müssen auf jeden Fall im Verzeichnis `/src/Entity` gespeichert werden. Dadurch ist gewährleistet, dass die Entity später automatisch von Doctrine erkannt wird. Damit dein Modul zuverlässig funktioniert, musst du Doctrine in deiner composer.json hinterlegen.
 
 ```
