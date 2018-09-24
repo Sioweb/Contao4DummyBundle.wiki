@@ -1,0 +1,1 @@
+In der Datei [/src/ContaoManager/Plugin.php](https://github.com/Sioweb/Contao4DummyBundle/blob/master/bundles/Sioweb/DummyBundle/src/ContaoManager/Plugin.php), kannst du grundsätzlich die Konfiguration, welche dir das System liefert bearbeitet. Dazu hilft dir die Funktion `getExtensionConfig`.
