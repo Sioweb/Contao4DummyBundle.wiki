@@ -2,6 +2,38 @@
 1. Dieses Repository herunterladen
 2. Das Verzeichnis `bundles` in den Root von Contao speichern
 3. Die $ROOT/composer.json anpassen wie in der [Beispiel-Datei](https://github.com/Sioweb/Contao4DummyBundle/blob/master/example_composer.json)
+4. Mit der Konsole im Contao-Rootverzeichnis `composer update` ausführen
+
+## $ROOT/composer.json
+
+Alle Pakete, die nicht auf Packagist gespeichert werden, müssen in der composer.json extra angegeben werden.
+
+### Pfade
+
+    "repositories": [
+        {
+            "type": "path",
+            "url": "bundles/Sioweb/DummyBundle"
+        }
+    ]
+
+### Git
+
+    "repositories": [
+        {
+            "type": "git",
+            "url": "www.github.com/ein/git/repository"
+        }
+    ]
+
+### Privates Packagist
+
+    "repositories": [
+        {
+            "type": "vnc",
+            "url": "package.domain.tld"
+        }
+    ]
 
 ## Lokales Bundle
 
