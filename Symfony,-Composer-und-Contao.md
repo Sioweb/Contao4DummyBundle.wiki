@@ -1,6 +1,6 @@
 Mit Contao 4 muss der Gedanke der konventionellen Modulstruktur losgelassen werden. Je mehr Klassen unabhängig von Contao existieren können, umso besser.
 
-Da stellt sich die Frage, wenn ohnehin schon so viele CMS auf Symfony setzen, warum dann ein CMS nutzen und nicht Symfony?
+**Da stellt sich die Frage, wenn ohnehin schon so viele CMS auf Symfony setzen, warum dann ein CMS nutzen und nicht Symfony?**
 
 Nun Symfony ist ein Framework und wie das Werkzeug in einem Werkzeugkasten keine Dinge reparieren oder aufbauen kann, wird auch Symfony uns keine Oberfläche bieten, die das Pflegen von Inhalten einfacher machen.
 
