@@ -27,3 +27,4 @@ Ein Paket brauch mindestens den Eintrag im Block `"require":"VERSION_NUMBER"`. I
 
 # [Package:] composer.json
 
+Jedes Paket benötigt zwingend eine Valide composer.json. Diese Datei weißt Composer an, was und wie das Paket behandelt werden soll und ob es noch weitere zu installierende Abhängigkeiten gibt.
